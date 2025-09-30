@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.16a9d2ef.css",
+    "main.js": "/static/js/main.ca63541f.js",
+    "static/js/453.0a36081d.chunk.js": "/static/js/453.0a36081d.chunk.js",
+    "static/media/gif-1.gif": "/static/media/gif-1.0f8d057ec4297779ee9a.gif",
+    "static/media/Website-Video--2.gif": "/static/media/Website-Video--2.22f6b03d8fa5cad6b215.gif",
+    "static/media/about.gif": "/static/media/about.f70df3cbc85660047bca.gif",
+    "static/media/Website-Video--3.gif": "/static/media/Website-Video--3.95bb1a4db74165004a4c.gif",
+    "static/media/Website-Video--4.gif": "/static/media/Website-Video--4.fa515560ea54099cad46.gif",
+    "static/media/ABOUT.png": "/static/media/ABOUT.8003eeb9bc9dddf865ad.png",
+    "static/media/service.png": "/static/media/service.4ac1679df16ef8f30a1b.png",
+    "static/media/hero.mp4": "/static/media/hero.781fa2f110e1119339af.mp4",
+    "static/media/user.png": "/static/media/user.16408ffcc39f263be7db.png",
+    "static/media/slick.svg": "/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/index.html",
+    "main.16a9d2ef.css.map": "/static/css/main.16a9d2ef.css.map",
+    "main.ca63541f.js.map": "/static/js/main.ca63541f.js.map",
+    "453.0a36081d.chunk.js.map": "/static/js/453.0a36081d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.16a9d2ef.css",
+    "static/js/main.ca63541f.js"
+  ]
+}
